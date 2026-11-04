@@ -12,3 +12,5 @@ Una **aplicación cliente** usa OpenID Connect para confiar la autenticación de
 El **IdP** emite un token de seguridad denominado **ID Token** con información básica del usuario autenticado.
 
 La **aplicación cliente** usa el **ID Token** para establecer sesion local.
+
+Tanto el **usuario** como la **aplicación cliente** deben confiar y estar registrados en el **IdP**
