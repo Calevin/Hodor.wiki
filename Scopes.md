@@ -11,4 +11,5 @@
 | roles          | OIDC opcional                 | Solicita que los roles del usuario se incluyan en el token como claims                     |
 |                |                               |                                                                                            |
 
+*OIDC: OpenID Connect (OIDC) 
 NOTA: Se pueden combinar por ejemplo `openid profile email api.read`
