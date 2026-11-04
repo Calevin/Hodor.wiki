@@ -16,9 +16,17 @@ echo "Challenge: $CHALLENGE"
 ```
 
 ### Paso 2: Iniciar la autorización en el navegador
-Abre la siguiente URL en el navegador (asumiendo que Hodor corre en el puerto 8080):
-```
-http://localhost:8080/oauth2/authorize?response_type=code&client_id=go-htmx-crud&scope=openid%20profile&redirect_uri=http://localhost:3000/callback&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM&code_challenge_method=S256
+Abre la siguiente [URL](http://localhost:8080/oauth2/authorize?response_type=code&client_id=go-htmx-crud&scope=openid%20profile&redirect_uri=http://localhost:3000/callback&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM&code_challenge_method=S256) en el navegador (asumiendo que Hodor corre en el puerto 8080):
+
+Desglose legible de la URL:
+```bash
+http://localhost:8080/oauth2/authorize?
+response_type=code # Pedimos un code
+&client_id=go-htmx-crud # el client debe estar registrado en el IdP
+&scope=openid%20profile # Scopes
+&redirect_uri=http://localhost:3000/callback # No es necesario que sea una url funcional
+&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM # el challenge generado en el paso 1
+&code_challenge_method=S256 # metodo que uso para generar el challenge
 ```
 
 1. Hodor te redirigirá a la vista de login (/login).
